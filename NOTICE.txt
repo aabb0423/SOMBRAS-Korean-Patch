@@ -1,0 +1,48 @@
+SOMBRAS: negative frames Korean fan translation
+
+Original game
+
+Copyright in the original game and its assets belongs to Maboroshi Artworks
+and the respective rights holders. Entalto Publishing published the game.
+The patch is an independent fan translation and requires the original game.
+https://store.steampowered.com/app/4553370/SOMBRAS_negative_frames/
+
+SIL Open Font License 1.1 fonts
+
+The Korean UI Sans faces derive from Montserrat. Korean UI Serif and Korean
+Save Serif derive from Zen Old Mincho. Korean Phone derives from DotGothic16.
+The Hangul outlines in these faces were adapted from Gowun Dodum. These
+modified fonts are distributed under the SIL Open Font License 1.1.
+See OFL-1.1.txt for the license text.
+
+Copyright 2011 The Montserrat Project Authors
+https://github.com/JulietaUla/Montserrat
+Copyright 2024 The Montserrat.Git Project Authors
+https://github.com/JulietaUla/Montserrat/tree/v9.000
+
+Copyright 2021 The Zen Old Mincho Project Authors
+https://github.com/googlefonts/zen-oldmincho
+
+Copyright 2020 The DotGothic16 Project Authors
+https://github.com/fontworks-fonts/DotGothic16
+
+Copyright 2021 The Gowun Dodum Project Authors
+https://github.com/yangheeryu/Gowun-Dodum
+
+Apache License 2.0 fonts
+
+Korean Typewriter is a modified Special Elite face with Hangul outlines
+adapted from Droid Sans Fallback. See Apache-2.0.txt for the license text.
+
+Special Elite copyright (c) 2010 Brian J. Bonislawsky DBA Astigmatic (AOETI).
+https://github.com/google/fonts/tree/main/apache/specialelite
+
+Droid Sans Fallback digitized data copyright Google Corporation (c) 2006.
+Copyright (c) 2005-2008, The Android Open Source Project.
+https://github.com/aosp-mirror/platform_frameworks_base/blob/android-4.4_r1/data/fonts/NOTICE
+
+Raster lettering
+
+Malgun Gothic, Batang, and Gungsuh from Windows were used to draw raster
+lettering in the localized game images.
+https://learn.microsoft.com/en-us/typography/fonts/font-faq
