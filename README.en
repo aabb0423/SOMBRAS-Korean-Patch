@@ -1,0 +1,30 @@
+# SOMBRAS: negative frames Korean Patch
+
+[한국어](README.md)
+
+This unofficial patch adds Korean localization to the Windows GOG edition of *SOMBRAS: negative frames*. Maboroshi Artworks developed the game, and Entalto Publishing published it. [Game page on GOG](https://www.gog.com/en/game/sombras_negative_frames)
+
+## What's translated
+
+- Menus, settings, control prompts, dialogue, quests, items, journal entries, and phone messages
+- Text in 36 images
+- Korean subtitles for 27 in-game videos, with the original on-screen captions and audio preserved
+
+## Compatibility
+
+Patch **v1.0.0** requires the original files from **GOG Windows build `60273877569574921`**. The installer checks the base PAK and IoStore files. Installation and removal were verified on a copy of that build. In-game behavior of the final patch and Steam compatibility are unverified.
+
+## Installation
+
+Use `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip` (about 60 MB). After extracting it, make sure the drive where the game is installed has at least 300 MB of free space.
+
+1. Close the game and extract all files from the ZIP into a single folder.
+2. Run `Patch.cmd` and enter `1`.
+3. Enter the path to the game folder containing `Sombras.exe`.
+4. Start the game and select **한국어** (Korean) under **Settings → Game → Language**. If Korean does not appear in the list, select English.
+
+## Uninstalling and restoring the original files
+
+Close the game, run the same `Patch.cmd`, and enter `2`. Enter the same game installation path to remove the patch and restore the original PAK.
+
+The installer saves the original PAK as `Sombras/Content/Paks/Sombras-Windows.pak.sombras-ko.bak`. Keep this backup for uninstallation. Uninstall the patch before updating the game. [Detailed installation and recovery guide in Korean](tools/release/안내문.txt)
