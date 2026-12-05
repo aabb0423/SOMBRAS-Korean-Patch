@@ -2,7 +2,11 @@
 
 [한국어](README.md)
 
-This unofficial patch adds Korean localization to the Windows GOG edition of *SOMBRAS: negative frames*. Maboroshi Artworks developed the game, and Entalto Publishing published it. [Game page on GOG](https://www.gog.com/en/game/sombras_negative_frames)
+This **unofficial fan translation** adds Korean localization to the Windows GOG edition of *SOMBRAS: negative frames*.
+
+## About the game
+
+*SOMBRAS: negative frames* is a first-person psychological horror adventure set in 2000s Japan. Photography student Shiomi Alterio takes pictures and develops film as she explores a distorted town and meets girls who look like her. [Steam store page](https://store.steampowered.com/app/4553370/SOMBRAS_negative_frames/) · [GOG store page](https://www.gog.com/en/game/sombras_negative_frames)
 
 ## What's translated
 
@@ -12,11 +16,11 @@ This unofficial patch adds Korean localization to the Windows GOG edition of *SO
 
 ## Compatibility
 
-Patch **v1.0.0** requires the original files from **GOG Windows build `60273877569574921`**. The installer checks the base PAK and IoStore files. Installation and removal were verified on a copy of that build. In-game behavior of the final patch and Steam compatibility are unverified.
+Patch **v1.0.0** requires the original files from **GOG Windows build `60273877569574921`**. The installer checks the base PAK and IoStore files. Steam compatibility is unverified.
 
 ## Installation
 
-Use `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip` (about 60 MB). After extracting it, make sure the drive where the game is installed has at least 300 MB of free space.
+Use `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip`. After extracting it, make sure the drive where the game is installed has at least 300 MB of free space.
 
 1. Close the game and extract all files from the ZIP into a single folder.
 2. Run `Patch.cmd` and enter `1`.
@@ -25,6 +29,10 @@ Use `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip` (about 60 MB). After extracting it, ma
 
 ## Uninstalling and restoring the original files
 
-Close the game, run the same `Patch.cmd`, and enter `2`. Enter the same game installation path to remove the patch and restore the original PAK.
+See `안내문.txt`, the Korean guide included in the patch ZIP.
 
-The installer saves the original PAK as `Sombras/Content/Paks/Sombras-Windows.pak.sombras-ko.bak`. Keep this backup for uninstallation. Uninstall the patch before updating the game. [Detailed installation and recovery guide in Korean](tools/release/안내문.txt)
+## Copyright and licenses
+
+Copyright in the original game and its assets belongs to the developer, **Maboroshi Artworks**, and the respective rights holders. **Entalto Publishing** published the game. This independent fan translation requires a copy of the original game.
+
+The patch ZIP contains the modified fonts' credits and license terms in `licenses/`. The original game assets remain subject to the respective rights holders' terms. 
