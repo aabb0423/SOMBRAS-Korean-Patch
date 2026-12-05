@@ -27,4 +27,4 @@
 
 게임을 종료한 뒤 같은 `Patch.cmd`를 실행하고 `2`를 입력하세요. 설치에 사용한 게임 폴더를 지정하면 패치가 제거되고 원본 PAK가 복원됩니다.
 
-설치 도구는 `Sombras/Content/Paks/Sombras-Windows.pak.sombras-ko.bak`에 원본 PAK를 보관합니다. 제거할 때 이 백업이 필요합니다. 게임 업데이트 전에는 패치를 제거하세요. [상세 설치·복원 안내](tools/release/안내문.txt)
+설치 도구는 `Sombras/Content/Paks/Sombras-Windows.pak.sombras-ko.bak`에 원본 PAK를 보관합니다. 제거할 때 이 백업이 필요합니다. 게임 업데이트 전에는 패치를 제거하세요. 
