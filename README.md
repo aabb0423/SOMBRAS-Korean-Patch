@@ -2,7 +2,11 @@
 
 [English](README.en.md)
 
-*SOMBRAS: negative frames*의 Windows GOG판에 한국어를 추가하는 비공식 패치입니다. 원작은 Maboroshi Artworks가 개발하고 Entalto Publishing이 배급했습니다. [GOG 게임 페이지](https://www.gog.com/en/game/sombras_negative_frames)
+*SOMBRAS: negative frames*의 Windows GOG판에 한국어를 추가하는 **비공식 팬 번역 패치**입니다.
+
+## 게임 소개
+
+2000년대 일본을 배경으로 한 1인칭 심리 호러 어드벤처입니다. 사진을 공부하는 시오미 알테리오는 뒤틀린 마을에서 사진을 찍고 필름을 현상하며 자신을 닮은 소녀들과 마주합니다. [Steam 상점 페이지](https://store.steampowered.com/app/4553370/SOMBRAS_negative_frames/) · [GOG 상점 페이지](https://www.gog.com/en/game/sombras_negative_frames)
 
 ## 한글화 범위
 
@@ -12,11 +16,11 @@
 
 ## 지원 버전
 
-한글 패치 **v1.0.0**은 Windows용 **GOG 빌드 `60273877569574921`**의 원본 파일에 적용합니다. 설치 도구는 원본 PAK와 IoStore 파일을 확인합니다. 해당 빌드의 복사본에서 설치와 제거를 확인했습니다. 최종 패치의 게임 내 동작과 Steam판 호환성은 미확인입니다.
+한글 패치 **v1.0.0**은 Windows용 **GOG 빌드 `60273877569574921`**의 원본 파일에 적용합니다. 설치 도구는 원본 PAK와 IoStore 파일을 확인합니다. Steam판 호환성은 미확인입니다.
 
 ## 설치
 
-배포 파일은 `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip`이며 약 60 MB입니다. 압축을 푼 뒤 게임 설치 드라이브에 300 MB 이상의 여유 공간을 확보하세요.
+배포 파일은 `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip`입니다. 압축을 푼 뒤 게임 설치 드라이브에 300 MB 이상의 여유 공간을 확보하세요.
 
 1. 게임을 종료하고 ZIP의 파일을 한 폴더에 모두 풉니다.
 2. `Patch.cmd`를 실행하고 `1`을 입력합니다.
@@ -25,6 +29,10 @@
 
 ## 제거 및 복원
 
-게임을 종료한 뒤 같은 `Patch.cmd`를 실행하고 `2`를 입력하세요. 설치에 사용한 게임 폴더를 지정하면 패치가 제거되고 원본 PAK가 복원됩니다.
+배포 ZIP에 들어 있는 `안내문.txt`를 읽어 주세요.
 
-설치 도구는 `Sombras/Content/Paks/Sombras-Windows.pak.sombras-ko.bak`에 원본 PAK를 보관합니다. 제거할 때 이 백업이 필요합니다. 게임 업데이트 전에는 패치를 제거하세요. 
+## 저작권 및 라이선스
+
+원작 게임과 그 구성 요소의 저작권은 개발사 **Maboroshi Artworks** 및 각 권리자에게 있습니다. 원작의 배급사는 **Entalto Publishing**입니다. 이 팬 번역은 제작·배급사와 독립적으로 제작됐으며 적용하려면 원본 게임이 필요합니다.
+
+수정 글꼴의 출처와 적용 라이선스는 배포 ZIP의 `licenses/` 폴더에서 확인할 수 있습니다. 원작 리소스에는 각 권리자의 이용 조건이 적용됩니다.
