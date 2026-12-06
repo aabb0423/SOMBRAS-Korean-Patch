@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-*SOMBRAS: negative frames*의 Windows GOG판에 한국어를 추가하는 **비공식 팬 번역 패치**입니다.
+*SOMBRAS: negative frames*의 Windows STEAM/ GOG판에 한국어를 추가하는 **비공식 팬 번역 패치**입니다.
 
 ## 게임 소개
 
@@ -16,11 +16,20 @@
 
 ## 지원 버전
 
-한글 패치 **v1.0.0**은 Windows용 **GOG 빌드 `60273877569574921`**의 원본 파일에 적용합니다. 설치 도구는 원본 PAK와 IoStore 파일을 확인합니다. Steam판 호환성은 미확인입니다.
+한글 패치 **v1.0.0**은 Windows용 Steam 빌드 27140786, Windows용 **GOG 빌드 `60273877569574921`**의 원본 파일에 적용합니다. 설치 도구는 원본 PAK와 IoStore 파일을 확인합니다. Steam판 호환성은 미확인입니다.
 
 ## 설치
 
-배포 파일은 `SOMBRAS-Korean-Patch-v1.0.0-GOG.zip`입니다. 압축을 푼 뒤 게임 설치 드라이브에 300 MB 이상의 여유 공간을 확보하세요.
+STEAM
+
+1. 게임을 종료하고 Sombras.exe가 있는 게임 설치 폴더를 엽니다.
+2. Sombras.exe가 있는 게임 폴더에 ZIP을 폴더 구조 그대로 풉니다. 같은 이름의 파일이 있으면 덮어쓰세요.
+   압축을 풀면 Sombras/Content/Paks에 Sombras-Korean_P.pak, Sombras-Korean_P.utoc,
+   Sombras-Korean_P.ucas가 들어갑니다.
+3. Steam에서 게임을 실행하고 설정 > 게임 > 언어에서 한국어를 선택하세요.
+   한국어 항목이 아직 보이지 않으면 언어 목록에서 영어를 선택하세요.
+
+GOG
 
 1. 게임을 종료하고 ZIP의 파일을 한 폴더에 모두 풉니다.
 2. `Patch.cmd`를 실행하고 `1`을 입력합니다.
